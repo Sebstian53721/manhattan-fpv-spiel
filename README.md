@@ -13,6 +13,8 @@ Dieses Projekt enthält nur das fertig gebaute Spiel.
 - Gebäude, Luftbilder 2024 und Straßenbäume: NYC Open Data / NYC OTI
 - Neue Hochhäuser, Farben, Parks und Brücken: [© OpenStreetMap-Mitwirkende](https://www.openstreetmap.org/copyright), Lizenz [ODbL](https://opendatacommons.org/licenses/odbl/1-0/)
 - Gelände und Umland: USGS, Terrain Tiles
+- Fahrbahnen und Gehwege: NYC Open Data
+- Oberflächen: [Poly Haven](https://polyhaven.com/license) (CC0)
 
 Fassaden sind nachempfunden, Werbetafeln erfunden.
 
