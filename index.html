@@ -7,8 +7,8 @@
     <meta name="description" content="Drohnensimulator über Manhattan für Meta Quest 3S und PC" />
     <meta name="theme-color" content="#0d1319" />
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23ffb52e'/%3E%3Cpath d='M9 9l14 14M23 9L9 23' stroke='%2314100a' stroke-width='3'/%3E%3C/svg%3E" />
-    <script type="module" crossorigin src="./assets/index-z5MVMXzg.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BQ1dNcjK.css">
+    <script type="module" crossorigin src="./assets/index-BCHG6bCO.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BHDA7MSb.css">
   </head>
   <body>
     <canvas id="view" aria-label="Blick aus der Drohne"></canvas>
@@ -16,10 +16,11 @@
     <canvas id="menu" aria-label="Pausenmenü"></canvas>
     <button id="menu-button" type="button">Menü</button>
     <pre id="debug"></pre>
+    <textarea id="keys" readonly inputmode="none" tabindex="-1" aria-label="Flugsteuerung"></textarea>
 
     <main id="start">
       <h1>Manhattan FPV</h1>
-      <p class="lead">Flieg aus Sicht der Drohne durch die echten Straßenschluchten von Midtown.</p>
+      <p class="lead">Flieg mit Drohne, F-16 oder Doppeldecker durch das echte Manhattan.</p>
 
       <div class="go">
         <button id="vr" class="main" type="button" disabled>In VR fliegen</button>
@@ -32,12 +33,15 @@
       <section class="setup" aria-label="Flug einrichten">
         <h2>Start bei</h2>
         <div id="spawns" class="choice"></div>
+        <h2>Fluggerät</h2>
+        <div id="crafts" class="choice"></div>
+        <p class="note">Die Drohne kann stehen bleiben. F-16 und Doppeldecker fliegen immer vorwärts.</p>
         <h2>Flugmodus</h2>
         <div class="choice">
           <button type="button" data-mode="einsteiger">Einsteiger</button>
           <button type="button" data-mode="acro">Acro</button>
         </div>
-        <p class="note">Einsteiger schwebt beim Loslassen. Acro dreht frei wie eine echte FPV-Drohne.</p>
+        <p class="note">Einsteiger hält sich beim Loslassen von selbst gerade. Acro dreht frei, auch Loopings und Rollen.</p>
       </section>
 
       <details>
@@ -49,7 +53,11 @@
           <tbody>
             <tr><th>Höhe, Drehen</th><td>linker Stick</td><td>W S, A D oder Maus ziehen</td></tr>
             <tr><th>Vor, seitlich</th><td>rechter Stick</td><td>Pfeiltasten</td></tr>
+            <tr><th>Flugzeug: schneller, langsamer</th><td>rechter Stick</td><td>Pfeil hoch, runter</td></tr>
             <tr><th>Turbo</th><td>rechter Trigger</td><td>Umschalt</td></tr>
+            <tr><th>Power-Modus an, aus</th><td>linker Trigger</td><td>P</td></tr>
+            <tr><th>Fluggerät wechseln</th><td>im Menü</td><td>F</td></tr>
+            <tr><th>Sicht wechseln</th><td>im Menü</td><td>V</td></tr>
             <tr><th>Neustart</th><td>A</td><td>R</td></tr>
             <tr><th>Flugmodus</th><td>B</td><td>M</td></tr>
             <tr><th>Nächster Ort</th><td>X</td><td>N</td></tr>
@@ -65,6 +73,7 @@
           Fassaden sind nachempfunden, Werbetafeln erfunden.
         </p>
       </details>
+      <p id="version" class="note"></p>
     </main>
   </body>
 </html>

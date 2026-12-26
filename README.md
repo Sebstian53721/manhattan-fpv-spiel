@@ -1,6 +1,6 @@
 # Manhattan FPV
 
-Drohnensimulator über Midtown Manhattan für die Meta Quest 3S und den PC. Läuft im Browser, ohne Installation:
+Flugsimulator über Midtown Manhattan für die Meta Quest 3S und den PC, mit Drohne, F-16 und Doppeldecker. Läuft im Browser, ohne Installation:
 
 **https://sebstian53721.github.io/manhattan-fpv-spiel/**
 
