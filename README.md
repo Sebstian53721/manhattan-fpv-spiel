@@ -2,7 +2,8 @@
 
 Flugsimulator über Midtown Manhattan für die Meta Quest 3S und den PC, mit Drohne, F-16 und Doppeldecker. Läuft im Browser, ohne Installation:
 
-**https://sebstian53721.github.io/manhattan-fpv-spiel/**
+- Mit Schießen auf andere Luftfahrzeuge: **https://sebstian53721.github.io/manhattan-fpv-spiel/**
+- Ohne Schießen: **https://sebstian53721.github.io/manhattan-fpv-spiel/ohne-schiessen/**
 
 Auf der Quest den Link im Browser öffnen und „In VR fliegen“ wählen. Am PC „Am Bildschirm fliegen“ wählen.
 
@@ -16,7 +17,7 @@ Dieses Projekt enthält nur das fertig gebaute Spiel.
 - Fahrbahnen und Gehwege: NYC Open Data
 - Oberflächen: [Poly Haven](https://polyhaven.com/license) (CC0)
 
-Fassaden sind nachempfunden, Werbetafeln erfunden.
+Fassaden sind nachempfunden, Werbetafeln erfunden. Die Plakate am Times Square sind eigene Motive zu bekannten Marken, keine echte Werbung und ohne Auftrag der Firmen. Die Marken gehören ihren Inhabern. Stimmen und Geräusche sind berechnet, nicht aufgenommen.
 
 ## Verwendete Software
 
