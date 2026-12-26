@@ -1,0 +1,21 @@
+# Manhattan FPV
+
+Drohnensimulator über Midtown Manhattan für die Meta Quest 3S und den PC. Läuft im Browser, ohne Installation:
+
+**https://sebstian53721.github.io/manhattan-fpv-spiel/**
+
+Auf der Quest den Link im Browser öffnen und „In VR fliegen“ wählen. Am PC „Am Bildschirm fliegen“ wählen.
+
+Dieses Projekt enthält nur das fertig gebaute Spiel.
+
+## Datenquellen
+
+- Gebäude, Luftbilder 2024 und Straßenbäume: NYC Open Data / NYC OTI
+- Neue Hochhäuser, Farben, Parks und Brücken: [© OpenStreetMap-Mitwirkende](https://www.openstreetmap.org/copyright), Lizenz [ODbL](https://opendatacommons.org/licenses/odbl/1-0/)
+- Gelände und Umland: USGS, Terrain Tiles
+
+Fassaden sind nachempfunden, Werbetafeln erfunden.
+
+## Verwendete Software
+
+three.js (MIT), Basis Universal (Apache 2.0), IWER (MIT), gl-matrix (MIT), webxr-layers-polyfill (Apache 2.0). Lizenztexte: [LIZENZEN.txt](LIZENZEN.txt)
