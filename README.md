@@ -1,13 +1,4 @@
-# Manhattan FPV
-
-Flugsimulator über Manhattan, von der Battery bis zum Central Park, und über Siegburg, das sich nördlich an den Park anschließt. Für die Meta Quest 3S und den PC, mit Drohne, F-16 und Doppeldecker. Läuft im Browser, ohne Installation:
-
-- Mit Schießen auf Luftfahrzeuge, Schiffe und Autos: **https://sebstian53721.github.io/manhattan-fpv-spiel/**
-- Ohne Schießen: **https://sebstian53721.github.io/manhattan-fpv-spiel/ohne-schiessen/**
-
-Auf der Quest den Link im Browser öffnen und „In VR fliegen“ wählen. Am PC „Am Bildschirm fliegen“ wählen.
-
-Dieses Projekt enthält nur das fertig gebaute Spiel.
+# Quellen und Lizenzen
 
 ## Datenquellen
 
