@@ -2,20 +2,27 @@
 <html lang="de">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Manhattan FPV" />
     <title>Manhattan FPV</title>
-    <meta name="description" content="Flugsimulator über Manhattan und Siegburg für Meta Quest 3S und PC" />
+    <meta name="description" content="Flugsimulator über Manhattan und Siegburg für Meta Quest 3S, PC und Handy" />
     <meta name="robots" content="noindex, nofollow, noarchive, noimageindex" />
     <meta name="referrer" content="same-origin" />
     <meta name="theme-color" content="#0d1319" />
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23ffb52e'/%3E%3Cpath d='M9 9l14 14M23 9L9 23' stroke='%2314100a' stroke-width='3'/%3E%3C/svg%3E" />
-    <script type="module" crossorigin src="./assets/index-DCWb8oD1.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BHDA7MSb.css">
+    <script type="module" crossorigin src="./assets/index-DVXNxx7O.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-O_TkKKnL.css">
   </head>
   <body>
     <canvas id="view" aria-label="Blick aus der Drohne"></canvas>
     <canvas id="osd" aria-hidden="true"></canvas>
     <canvas id="menu" aria-label="Pausenmenü"></canvas>
+    <div id="touch"></div>
+    <div id="sheet"></div>
+    <p id="turn">Bitte das Handy quer halten</p>
     <button id="menu-button" type="button">Menü</button>
     <pre id="debug"></pre>
     <textarea id="keys" readonly inputmode="none" tabindex="-1" aria-label="Flugsteuerung"></textarea>
@@ -48,7 +55,18 @@
 
       <details>
         <summary>Steuerung</summary>
-        <table>
+        <table class="phone-only">
+          <tbody>
+            <tr><th>Linker Daumen</th><td>Drohne, Hubschrauber: vor, zurück, drehen. Flugzeug: steigen, sinken, Kurve</td></tr>
+            <tr><th>Hoch, Runter</th><td>Drohne und Hubschrauber steigen und sinken</td></tr>
+            <tr><th>Gas, Bremse</th><td>Flugzeug schneller, langsamer</td></tr>
+            <tr><th>Turbo</th><td>antippen: an, noch einmal: aus</td></tr>
+            <tr><th>Fadenkreuz</th><td>mit dem Finger übers Bild wischen, zweimal tippen: Mitte</td></tr>
+            <tr><th>Nach einem Absturz</th><td>ins Bild tippen</td></tr>
+            <tr><th>Acro</th><td>linker Daumen: Schub und Drehen, rechter Daumen: neigen</td></tr>
+          </tbody>
+        </table>
+        <table class="no-phone">
           <thead>
             <tr><th></th><th>Quest / Gamepad</th><th>Tastatur</th></tr>
           </thead>
@@ -69,7 +87,7 @@
             <tr><th>Menü</th><td>Y</td><td>Esc, Joystick: Taste 7</td></tr>
           </tbody>
         </table>
-        <p class="note">Quest in Acro: beide Sticks fliegen wie am Gamepad, das Fadenkreuz bleibt fest.</p>
+        <p class="note no-phone">Quest in Acro: beide Sticks fliegen wie am Gamepad, das Fadenkreuz bleibt fest.</p>
       </details>
       <details>
         <summary>Datenquellen</summary>
